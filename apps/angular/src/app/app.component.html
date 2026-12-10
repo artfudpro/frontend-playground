@@ -1,0 +1,14 @@
+<div class="app">
+  <header><div><h1>Skill Showcase — Angular</h1><p>The same demo app, built in Angular.</p></div>
+  <button (click)="toggleTheme()">{{ dark ? "☀️ Light" : "🌙 Dark" }}</button></header>
+  <main>
+    <input class="search" type="search" placeholder="Search skills…" [(ngModel)]="search" aria-label="Search skills" />
+    <p class="stats">⭐ {{ favourites.length }} favourite{{ favourites.length === 1 ? "" : "s" }} · {{ total }} skills</p>
+    <p *ngIf="filtered.length === 0" class="empty">No skills match “{{ search }}”.</p>
+    <section *ngFor="let cat of filtered" class="category"><h2>{{ cat.name }}</h2><ul class="skills">
+      <li *ngFor="let skill of cat.skills"><button [class]="isFavourite(skill) ? 'skill fav' : 'skill'" [attr.aria-pressed]="isFavourite(skill)" (click)="toggleFavourite(skill)">{{ isFavourite(skill) ? "★ " : "☆ " }}{{ skill }}</button></li>
+    </ul></section>
+    <section class="counter"><h2>Counter</h2><button (click)="decrement()">−</button><strong>{{ count }}</strong><button (click)="increment()">+</button><button (click)="reset()">Reset</button></section>
+  </main>
+  <footer>Angular · TypeScript · Angular CLI · Component state</footer>
+</div>

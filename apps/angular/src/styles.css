@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+:root { --bg: #f8fafc; --surface: #ffffff; --text: #0f172a; --muted: #64748b; --border: #e2e8f0; --accent: #4f46e5; --chip: #eef2ff; }
+[data-theme="dark"] { --bg: #0f172a; --surface: #1e293b; --text: #f1f5f9; --muted: #94a3b8; --border: #334155; --accent: #818cf8; --chip: #312e81; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); }
+.app { min-height: 100vh; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.25rem 2rem; background: var(--surface); border-bottom: 1px solid var(--border); flex-wrap: wrap; }
+header h1 { margin: 0; font-size: 1.5rem; }
+header p { margin: 0.25rem 0 0; color: var(--muted); }
+button { cursor: pointer; border: 1px solid var(--border); background: var(--surface); color: var(--text); border-radius: 0.5rem; padding: 0.5rem 0.9rem; font: inherit; }
+button:hover { border-color: var(--accent); }
+main { max-width: 960px; margin: 0 auto; padding: 2rem; }
+.search { width: 100%; padding: 0.75rem 1rem; font: inherit; border: 1px solid var(--border); border-radius: 0.5rem; background: var(--surface); color: var(--text); margin-bottom: 0.5rem; }
+.stats { color: var(--muted); margin: 0.75rem 0 1.5rem; }
+.category { margin-bottom: 1.75rem; }
+.category h2 { font-size: 1.1rem; margin: 0 0 0.6rem; }
+.skills { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; margin: 0; padding: 0; }
+.skill { background: var(--chip); border: 1px solid var(--border); border-radius: 999px; padding: 0.4rem 0.8rem; }
+.skill.fav { background: var(--accent); color: #fff; border-color: var(--accent); }
+.counter { margin-top: 2rem; padding: 1.25rem; background: var(--surface); border: 1px solid var(--border); border-radius: 0.75rem; display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.counter strong { font-size: 1.5rem; min-width: 2.5rem; text-align: center; }
+.empty { color: var(--muted); }
+footer { text-align: center; color: var(--muted); padding: 1rem; font-size: 0.9rem; }
